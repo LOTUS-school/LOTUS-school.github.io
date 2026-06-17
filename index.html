@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="title">LOTUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-toutch-icon.png">
@@ -13,7 +15,7 @@
   <meta name="keywords" content="LOTUS, онлайн обучение английскому, английский язык онлайн, занятия по английскому, преподаватель английского, репетитор по английскому онлайн">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="LOTUS">
-  <meta property="og:description" content="LOTUS — онлайн школа английского языка">
+  <meta property="og:description" content="LOTUS - онлайн школа английского языка">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LOTUS">
   <meta property="og:image" content="https://elt-lotus.ru/assets/apple-toutch-icon.png">
@@ -51,7 +53,7 @@
           <span class="lang-btn" id="flag-russian" title="Русский">🇷🇺</span>
           <span class="lang-btn" id="flag-english" title="English" style="display:none">🇺🇸</span>
         </div>
-        <button class="nav-toggle" id="navToggle" aria-label="Меню">
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Меню">
           <span class="nav-toggle-icon"></span>
         </button>
       </div>
@@ -64,11 +66,11 @@
       <div class="hero-content">
         <span class="hero-badge">✨ <span data-i18n="hero_badge">Онлайн-школа английского</span></span>
         <h1>
-          <span data-i18n="hero_title">LOTUS —</span>
+          <span data-i18n="hero_title">LOTUS</span>
           <br>
-          <span class="highlight" data-i18n="hero_title_highlight">английский с душой</span>
+          <span class="highlight"><span data-i18n="hero_title_highlight">- английский с душой</span></span>
         </h1>
-        <p class="hero-description" data-i18n="hero_desc">Индивидуальные и групповые занятия с опытным преподавателем. Погружение в язык для взрослых с уровнем B2–C2.</p>
+        <p class="hero-description" data-i18n="hero_desc">Индивидуальные и групповые занятия с опытным преподавателем. Погружение в язык для взрослых с уровнем B2-C2.</p>
         <div class="hero-buttons">
           <a href="#signup" class="btn btn-primary" data-i18n="hero_cta_signup">Записаться</a>
           <a href="rules.html" class="btn btn-secondary" data-i18n="hero_cta_rules">Правила занятий</a>
@@ -86,13 +88,12 @@
   <section id="about" class="section about">
     <div class="container">
       <div class="section-header">
-        <span class="section-label" data-i18n="about_label">О преподавателе</span>
         <h2 data-i18n="about_title">Наталья Кузнецова</h2>
-          <p class="section-subtitle" data-i18n="about_experience_title">Преподаю английский для взрослых (B2–C2)</p>
+        <p class="section-subtitle" data-i18n="about_experience_title">Преподаю английский для взрослых (B2-C2)</p>
       </div>
       <div class="about-grid">
         <div class="about-text">
-          <p data-i18n="about_description_1">Я преподаватель английского языка. Язык — это моя жизнь, работа и хобби.</p>
+          <p data-i18n="about_description_1">Я преподаватель английского языка. Язык - это моя жизнь, работа и хобби.</p>
           <p>
             <span data-i18n="about_description_2">Посетите мой профиль ВКонтакте и</span>
             <a href="https://vk.me/ganumuna" target="_blank" data-i18n="about_description_3">напишите</a>
@@ -111,15 +112,15 @@
         </div>
         <div class="about-stats">
           <div class="stat-card fade-in">
-            <div class="stat-number">15+</div>
+            <div class="stat-number stat-number-mono">15+</div>
             <div class="stat-label" data-i18n="stat_years">лет опыта</div>
           </div>
           <div class="stat-card fade-in stagger-1">
-            <div class="stat-number">B2–C2</div>
+            <div class="stat-number stat-number-mono">B2-C2</div>
             <div class="stat-label" data-i18n="stat_levels">уровни обучения</div>
           </div>
           <div class="stat-card fade-in stagger-2">
-            <div class="stat-number">60/90</div>
+            <div class="stat-number stat-number-mono">60/90</div>
             <div class="stat-label" data-i18n="stat_minutes">минут занятие</div>
           </div>
           <div class="stat-card fade-in stagger-3">
@@ -140,39 +141,35 @@
         <p data-i18n="services_subtitle">Выберите формат занятий, который подходит именно вам</p>
       </div>
       <div class="services-grid">
-        <!-- Card 1: Individual -->
         <div class="service-card fade-in">
           <div class="service-icon">👤</div>
           <h3 data-i18n="services_one_to_one">Индивидуальное занятие</h3>
           <p class="service-details" data-i18n="services_duration">длительность: 60/90 мин</p>
-          <p class="service-price" data-i18n="services_price">1 200 / 1 600 ₽</p>
+          <p class="service-price" data-i18n="services_price_short">1 200 / 1 600 ₽</p>
           <a target="_blank" href="https://vk.com/market/product/individualnoe-zanyatie-183802545-4167343" class="btn btn-primary" data-i18n="services_learn_more">Подробнее</a>
         </div>
 
-        <!-- Card 2: Group -->
         <div class="service-card fade-in stagger-1">
           <div class="service-icon">👥</div>
           <h3 data-i18n="services_group_class">Групповое занятие</h3>
           <p class="service-details" data-i18n="services_duration_group">длительность: 60/90 мин</p>
-          <p class="service-price" data-i18n="services_price_group">900 / 1 300 ₽</p>
+          <p class="service-price" data-i18n="services_price_group_short">900 / 1 300 ₽</p>
           <a target="_blank" href="https://vk.com/market/product/gruppovoe-zanyatie-183802545-4167353" class="btn btn-primary" data-i18n="services_learn_more_group">Подробнее</a>
         </div>
 
-        <!-- Card 3: IELTS -->
         <div class="service-card fade-in stagger-2">
           <div class="service-icon">🎓</div>
           <h3 data-i18n="services_cambridge_exams">Подготовка к IELTS</h3>
           <p class="service-details" data-i18n="services_duration_cambridge">длительность: 90 мин</p>
-          <p class="service-price" data-i18n="services_price_cambridge">2 500 ₽</p>
+          <p class="service-price" data-i18n="services_price_cambridge_short">2 500 ₽</p>
           <a target="_blank" href="https://vk.com/market/product/podgotovka-k-mezhdunarodnym-ekzamenam-183802545-4167350" class="btn btn-primary" data-i18n="services_learn_more_cambridge">Подробнее</a>
         </div>
 
-        <!-- Card 4: Consultation -->
         <div class="service-card fade-in stagger-3">
           <div class="service-icon">💬</div>
           <h3 data-i18n="services_consultation">Консультация</h3>
           <p class="service-details" data-i18n="services_duration_consultation">длительность: 60 мин</p>
-          <p class="service-price" data-i18n="services_price_consultation">2 000 ₽</p>
+          <p class="service-price" data-i18n="services_price_consultation_short">2 000 ₽</p>
           <a target="_blank" href="https://vk.me/ganumuna" class="btn btn-primary" data-i18n="services_learn_more_consultation">Подробнее</a>
         </div>
       </div>
@@ -183,7 +180,6 @@
   <section id="events" class="section about">
     <div class="container">
       <div class="section-header">
-        <span class="section-label" data-i18n="events_label">События</span>
         <h2 data-i18n="events_title">Предстоящие события</h2>
         <p data-i18n="events_subtitle">Следите за новостями и анонсами в нашем сообществе</p>
       </div>
@@ -199,7 +195,6 @@
   <section id="signup" class="section signup">
     <div class="container">
       <div class="section-header">
-        <span class="section-label" data-i18n="signup_label">Запись</span>
         <h2 data-i18n="signup_title">Записаться на занятие</h2>
       </div>
       <div class="signup-content fade-in">
@@ -218,7 +213,7 @@
             <span data-i18n="signup_benefit_3">Гибкое расписание</span>
           </div>
         </div>
-        <button class="btn btn-primary btn-lg" id="openModalBtn">
+        <button type="button" class="btn btn-primary btn-lg" id="openModalBtn">
           <span data-i18n="signup_button">Записаться на занятие</span>
         </button>
       </div>
@@ -228,7 +223,7 @@
   <!-- ============ MODAL ============ -->
   <div id="surveyModal" class="modal">
     <div class="modal-content">
-      <button class="modal-close" id="modalCloseBtn">✕</button>
+      <button type="button" class="modal-close" id="modalCloseBtn">✕</button>
       <iframe src="/survey.html" title="Анкета"></iframe>
     </div>
   </div>
@@ -237,7 +232,6 @@
   <section id="contact" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-label" data-i18n="contact_label">Контакты</span>
         <h2 data-i18n="contact_title">Свяжитесь со мной</h2>
       </div>
       <div class="contact-grid fade-in">
@@ -272,12 +266,12 @@
         <a href="https://www.donationalerts.com/r/Ganumuna" target="_blank" class="donation-link-footer" data-i18n="forcoffe">☕️ На чашечку кофе</a>
       </div>
       <p class="footer-text" data-i18n="footer_copyright">© 2026 LOTUS. Все права защищены.</p>
-      <p class="footer-text" data-i18n="footer_tagline">Язык — это моя жизнь, работа и хобби.</p>
+      <p class="footer-text" data-i18n="footer_tagline">Язык - это моя жизнь, работа и хобби.</p>
     </div>
   </footer>
 
   <!-- ============ BACK TO TOP ============ -->
-  <button class="back-to-top" id="backToTop" aria-label="Наверх">↑</button>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Наверх">↑</button>
 
   <!-- ============ VK WIDGET ============ -->
   <script src="https://vk.com/js/api/openapi.js?173"></script>

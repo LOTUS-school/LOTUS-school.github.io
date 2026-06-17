@@ -4,42 +4,49 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Анкета | LOTUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --primary: #7C3AED;
-      --primary-hover: #6D28D9;
-      --primary-light: #A78BFA;
-      --primary-subtle: #F5F3FF;
-      --text-primary: #1E1B2E;
-      --text-secondary: #6B6580;
-      --text-muted: #9B95B0;
-      --border: #E8E5F0;
-      --bg: #F8F7FC;
+      --primary: #6D3AD7;
+      --primary-hover: #5528B5;
+      --primary-light: #8B6CE6;
+      --primary-subtle: #F0ECF9;
+      --text-primary: #1A1816;
+      --text-secondary: #6B6560;
+      --text-muted: #9C958F;
+      --border: #E6E2DE;
+      --bg: #F5F3F0;
       --card-bg: #FFFFFF;
-      --shadow: 0 4px 24px rgba(124, 58, 237, 0.08);
+      --shadow: 0 4px 24px rgba(109, 58, 215, 0.08);
       --radius: 16px;
-      --radius-sm: 10px;
+      --radius-sm: 8px;
+      --font-sans: 'Manrope', system-ui, -apple-system, sans-serif;
     }
 
     body.dark {
-      --bg: #1A1423;
-      --card-bg: #1A1423;
-      --text-primary: #F1F0F6;
-      --text-secondary: #A09AB8;
+      --bg: #16131C;
+      --card-bg: #16131C;
+      --text-primary: #EEECF0;
+      --text-secondary: #9A95A3;
       --text-muted: #6B6580;
-      --border: #2D2640;
-      --primary-subtle: rgba(124, 58, 237, 0.15);
-      --shadow: 0 4px 24px rgba(0, 0, 0, 0.3);
+      --border: #2A2633;
+      --primary-subtle: rgba(109, 58, 215, 0.15);
+      --shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      font-family: var(--font-sans);
+      font-weight: 500;
       background: var(--bg);
       color: var(--text-primary);
       line-height: 1.6;
       padding: 24px 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
     }
 
     .form-card {
@@ -52,8 +59,8 @@
     }
 
     .form-header {
-      background: linear-gradient(135deg, #7C3AED, #A78BFA);
-      padding: 32px 32px 28px;
+      background: linear-gradient(135deg, #6D3AD7, #8B6CE6);
+      padding: 36px 32px 28px;
       text-align: center;
     }
 
@@ -62,6 +69,7 @@
       font-size: 1.5rem;
       font-weight: 700;
       margin-bottom: 4px;
+      letter-spacing: -0.02em;
     }
 
     .form-header p {
@@ -70,7 +78,7 @@
     }
 
     .form-body {
-      padding: 28px 32px 32px;
+      padding: 32px 32px 36px;
     }
 
     .form-group {
@@ -84,13 +92,13 @@
     .form-label {
       display: block;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       margin-bottom: 8px;
       color: var(--text-primary);
     }
 
     .form-label .required {
-      color: #EF4444;
+      color: #E05A4A;
       margin-left: 2px;
     }
 
@@ -98,8 +106,9 @@
     .form-textarea {
       width: 100%;
       padding: 12px 16px;
-      font-size: 0.95rem;
-      font-family: inherit;
+      font-size: 0.9rem;
+      font-family: var(--font-sans);
+      font-weight: 500;
       color: var(--text-primary);
       background: var(--bg);
       border: 2px solid var(--border);
@@ -111,7 +120,7 @@
     .form-input:focus,
     .form-textarea:focus {
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+      box-shadow: 0 0 0 3px rgba(109, 58, 215, 0.12);
     }
 
     .form-input::placeholder,
@@ -125,7 +134,6 @@
       resize: vertical;
     }
 
-    /* Checkboxes & Radios */
     .options-grid {
       display: flex;
       flex-direction: column;
@@ -203,7 +211,7 @@
     }
 
     .option-item .option-text {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--text-secondary);
       line-height: 1.5;
     }
@@ -212,7 +220,6 @@
       color: var(--text-primary);
     }
 
-    /* Other input */
     .other-input {
       display: none;
       margin-top: 8px;
@@ -223,7 +230,6 @@
       display: block;
     }
 
-    /* Agreement */
     .agreement-item {
       display: flex;
       align-items: flex-start;
@@ -272,7 +278,7 @@
     }
 
     .agreement-item .option-text {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--text-secondary);
       line-height: 1.5;
     }
@@ -282,7 +288,6 @@
       text-decoration: underline;
     }
 
-    /* Submit */
     .submit-area {
       margin-top: 28px;
     }
@@ -290,21 +295,21 @@
     .btn-submit {
       width: 100%;
       padding: 14px 24px;
-      font-size: 1.05rem;
+      font-size: 1rem;
       font-weight: 700;
-      font-family: inherit;
+      font-family: var(--font-sans);
       color: #fff;
-      background: linear-gradient(135deg, #7C3AED, #A78BFA);
+      background: linear-gradient(135deg, #6D3AD7, #8B6CE6);
       border: none;
       border-radius: var(--radius-sm);
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
-      box-shadow: 0 4px 16px rgba(124, 58, 237, 0.3);
+      box-shadow: 0 4px 16px rgba(109, 58, 215, 0.3);
     }
 
     .btn-submit:hover {
       transform: translateY(-1px);
-      box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+      box-shadow: 0 6px 20px rgba(109, 58, 215, 0.4);
     }
 
     .btn-submit:active {
@@ -318,14 +323,13 @@
       color: var(--text-muted);
     }
 
-    /* Modals */
     .modal {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 1000;
-      background: rgba(0,0,0,0.5);
-      backdrop-filter: blur(4px);
+      background: rgba(26, 24, 22, 0.55);
+      backdrop-filter: blur(6px);
       align-items: center;
       justify-content: center;
       animation: fadeIn 0.2s ease;
@@ -353,23 +357,24 @@
     .modal-content h2 {
       font-size: 1.3rem;
       margin-bottom: 8px;
+      letter-spacing: -0.02em;
     }
 
     .modal-content p {
       color: var(--text-secondary);
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       margin-bottom: 20px;
     }
 
     .modal-content .btn-modal {
       padding: 10px 32px;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
       font-weight: 600;
-      font-family: inherit;
+      font-family: var(--font-sans);
       color: #fff;
       background: var(--primary);
       border: none;
-      border-radius: 100px;
+      border-radius: var(--radius-full);
       cursor: pointer;
       transition: background 0.2s;
     }
@@ -402,48 +407,43 @@
 
     <form class="form-body" id="surveyForm">
 
-      <!-- Name -->
       <div class="form-group">
         <label class="form-label" for="fieldName">Как вас зовут? <span class="required">*</span></label>
         <input class="form-input" type="text" id="fieldName" name="name" placeholder="Имя и фамилия" required>
       </div>
 
-      <!-- How found -->
       <div class="form-group">
         <label class="form-label" for="fieldSource">Как вы узнали обо мне? <span class="required">*</span></label>
         <input class="form-input" type="text" id="fieldSource" name="nowaboutus" placeholder="Например: рекомендация, ВКонтакте, Telegram" required>
       </div>
 
-      <!-- About self -->
       <div class="form-group">
         <label class="form-label" for="fieldAbout">Расскажите немного о себе <span class="required">*</span></label>
         <textarea class="form-textarea" id="fieldAbout" name="aboutme" placeholder="Сколько вам лет, откуда вы, ваши увлечения, чем занимаетесь" required></textarea>
       </div>
 
-      <!-- Service -->
       <div class="form-group">
         <span class="form-label">Какая услуга вас интересует? <span class="required">*</span></span>
         <div class="options-grid" id="serviceOptions">
           <label class="option-item">
             <input type="checkbox" name="service[]" value="Индивидуальное занятие">
-            <span class="option-text"><strong>Индивидуальное занятие</strong> — 1 200 ₽ / 60 мин, 1 600 ₽ / 90 мин</span>
+            <span class="option-text"><strong>Индивидуальное занятие</strong> - 1 200 ₽ / 60 мин, 1 600 ₽ / 90 мин</span>
           </label>
           <label class="option-item">
             <input type="checkbox" name="service[]" value="Групповое занятие">
-            <span class="option-text"><strong>Групповое занятие</strong> — 900 ₽ / 60 мин, 1 300 ₽ / 90 мин</span>
+            <span class="option-text"><strong>Групповое занятие</strong> - 900 ₽ / 60 мин, 1 300 ₽ / 90 мин</span>
           </label>
           <label class="option-item">
             <input type="checkbox" name="service[]" value="Подготовка к международным экзаменам">
-            <span class="option-text"><strong>Подготовка к IELTS</strong> — 2 500 ₽ / 90 мин</span>
+            <span class="option-text"><strong>Подготовка к IELTS</strong> - 2 500 ₽ / 90 мин</span>
           </label>
           <label class="option-item">
             <input type="checkbox" name="service[]" value="Консультация по онлайн обучению">
-            <span class="option-text"><strong>Консультация</strong> — 2 000 ₽ / 60 мин</span>
+            <span class="option-text"><strong>Консультация</strong> - 2 000 ₽ / 60 мин</span>
           </label>
         </div>
       </div>
 
-      <!-- Goal -->
       <div class="form-group">
         <span class="form-label">С какой целью хотите изучать английский? <span class="required">*</span></span>
         <div class="options-grid" id="goalOptions">
@@ -481,44 +481,41 @@
         </div>
       </div>
 
-      <!-- Level -->
       <div class="form-group">
         <span class="form-label">Какой у вас уровень языка? <span class="required">*</span></span>
         <div class="options-grid" id="levelOptions">
           <label class="option-item">
             <input type="radio" name="languagelevel" value="Beginner" required>
-            <span class="option-text"><strong>Beginner</strong> — ранее не изучали</span>
+            <span class="option-text"><strong>Beginner</strong> - ранее не изучали</span>
           </label>
           <label class="option-item">
             <input type="radio" name="languagelevel" value="Elementary">
-            <span class="option-text"><strong>Elementary</strong> — простые фразы, понимаю собеседников</span>
+            <span class="option-text"><strong>Elementary</strong> - простые фразы, понимаю собеседников</span>
           </label>
           <label class="option-item">
             <input type="radio" name="languagelevel" value="Pre-Intermediate">
-            <span class="option-text"><strong>Pre-Intermediate</strong> — могу говорить на знакомые темы</span>
+            <span class="option-text"><strong>Pre-Intermediate</strong> - могу говорить на знакомые темы</span>
           </label>
           <label class="option-item">
             <input type="radio" name="languagelevel" value="Intermediate">
-            <span class="option-text"><strong>Intermediate</strong> — участвую в беседах, обосновываю мнение</span>
+            <span class="option-text"><strong>Intermediate</strong> - участвую в беседах, обосновываю мнение</span>
           </label>
           <label class="option-item">
             <input type="radio" name="languagelevel" value="Advanced">
-            <span class="option-text"><strong>Advanced</strong> — бегло и грамотно изъясняюсь</span>
+            <span class="option-text"><strong>Advanced</strong> - бегло и грамотно изъясняюсь</span>
           </label>
           <label class="option-item">
             <input type="radio" name="languagelevel" value="Proficiency">
-            <span class="option-text"><strong>Proficiency</strong> — уровень носителя</span>
+            <span class="option-text"><strong>Proficiency</strong> - уровень носителя</span>
           </label>
         </div>
       </div>
 
-      <!-- Experience -->
       <div class="form-group">
         <label class="form-label" for="fieldExperience">Расскажите о вашем опыте изучения английского</label>
         <textarea class="form-textarea" id="fieldExperience" name="experience" placeholder="Где и сколько изучали, сильные и слабые стороны. Постарайтесь ответить развёрнуто."></textarea>
       </div>
 
-      <!-- Difficulties -->
       <div class="form-group">
         <span class="form-label">Что представляет наибольшую трудность?</span>
         <div class="options-grid" id="difficultyOptions">
@@ -552,25 +549,21 @@
         </div>
       </div>
 
-      <!-- Schedule -->
       <div class="form-group">
         <label class="form-label" for="fieldTime">В какое время и день удобно заниматься? <span class="required">*</span></label>
         <input class="form-input" type="text" id="fieldTime" name="time" placeholder="Например: вечер будних после 19:00, или суббота утро" required>
       </div>
 
-      <!-- Contact -->
       <div class="form-group">
         <label class="form-label" for="fieldSocial">Как с вами связаться? <span class="required">*</span></label>
         <input class="form-input" type="text" id="fieldSocial" name="socialink" placeholder="Ссылка на VK, Telegram, или номер телефона" required>
       </div>
 
-      <!-- Wishes -->
       <div class="form-group">
         <label class="form-label" for="fieldWishes">Пожелания или вопросы по организации занятий</label>
         <textarea class="form-textarea" id="fieldWishes" name="wishes" placeholder="Напишите, если есть особые пожелания"></textarea>
       </div>
 
-      <!-- Agreement -->
       <div class="form-group">
         <label class="agreement-item" id="rulesLabel">
           <input type="checkbox" name="rules" value="Я прочитал правила и согласен с ними" required>
@@ -578,9 +571,8 @@
         </label>
       </div>
 
-      <!-- Submit -->
       <div class="submit-area">
-        <button class="btn-submit" type="submit">Отправить анкету</button>
+        <button type="submit" class="btn-submit">Отправить анкету</button>
       </div>
       <p class="form-footer-text">Благодарю за уделенное время и с нетерпением жду встречи 🤗</p>
     </form>
@@ -592,7 +584,7 @@
       <div class="modal-icon">✅</div>
       <h2>Отлично!</h2>
       <p>Анкета успешно отправлена. Я свяжусь с вами в ближайшее время 🤗</p>
-      <button class="btn-modal" id="closeSuccess">Закрыть</button>
+      <button type="button" class="btn-modal" id="closeSuccess">Закрыть</button>
     </div>
   </div>
 
@@ -602,12 +594,11 @@
       <div class="modal-icon">😕</div>
       <h2>Ошибка</h2>
       <p>Не удалось отправить анкету. Попробуйте ещё раз позже или напишите мне напрямую.</p>
-      <button class="btn-modal" id="closeError">Закрыть</button>
+      <button type="button" class="btn-modal" id="closeError">Закрыть</button>
     </div>
   </div>
 
   <script>
-    // Apply site theme from localStorage before rendering
     (function() {
       if (localStorage.getItem('theme') === 'dark-theme') {
         document.body.classList.add('dark');
@@ -617,7 +608,6 @@
     document.addEventListener('DOMContentLoaded', function () {
       'use strict';
 
-      // ── Toggle "other" fields ──
       function setupOtherToggle(checkboxId, inputId) {
         const check = document.getElementById(checkboxId);
         const input = document.getElementById(inputId);
@@ -634,13 +624,11 @@
       setupOtherToggle('goalOtherCheck', 'goalOtherInput');
       setupOtherToggle('diffOtherCheck', 'diffOtherInput');
 
-      // ── Checkbox/radio visual styling ──
       document.querySelectorAll('.option-item input[type="checkbox"], .option-item input[type="radio"]').forEach(function (input) {
         input.addEventListener('change', function () {
           const label = this.closest('.option-item');
           if (!label) return;
           if (this.type === 'radio') {
-            // Uncheck siblings
             const group = label.closest('.options-grid');
             if (group) group.querySelectorAll('.option-item').forEach(function (item) { item.classList.remove('checked'); });
           }
@@ -648,7 +636,6 @@
         });
       });
 
-      // ── Agreement visual ──
       const rulesCheck = document.querySelector('.agreement-item input');
       if (rulesCheck) {
         rulesCheck.addEventListener('change', function () {
@@ -656,7 +643,6 @@
         });
       }
 
-      // ── Form submission ──
       var form = document.getElementById('surveyForm');
       var modalSuccess = document.getElementById('successModal');
       var modalError = document.getElementById('errorModal');
@@ -678,7 +664,6 @@
           });
       });
 
-      // ── Modal close ──
       function closeModal(modal) {
         if (modal) modal.classList.remove('show');
       }
