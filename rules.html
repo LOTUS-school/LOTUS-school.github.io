@@ -1,69 +1,98 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title data-i18n="title_rules"></title>
-    <link rel="stylesheet" href="/css/styles.css">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <meta name="description" content="LOTUS rules">
-    <meta property="og:title" content="Правила LOTUS">
-    <meta property="og:description" content="Правила занятий в онлайн школе LOTUS">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Правила LOTUS">
-    <meta property="og:image" content="https://elt-lotus.ru/assets/apple-toutch-icon.png">
-    <meta property="og:locale" content="en_US">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="title_rules">Правила LOTUS</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <meta name="description" content="Правила занятий в онлайн школе LOTUS">
+  <meta property="og:title" content="Правила LOTUS">
+  <meta property="og:description" content="Правила занятий в онлайн школе LOTUS">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Правила LOTUS">
+  <meta property="og:image" content="https://elt-lotus.ru/assets/apple-toutch-icon.png">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="canonical" href="https://elt-lotus.ru/rules.html">
 </head>
 <body>
-    <header class="nav-bar">
-        <nav>
-            <button class="nav-toggle" title="Смена темы">
-                <span class="nav-toggle-icon"></span>
-            </button>
-            <ul class="nav-menu">
-                <li><a href="/"><img src="assets/favicon.ico" alt="logo" class="logo"></a></li>
-                <li><a href="/#about" data-i18n="nav_about"></a></li>
-                <li><a href="/#services" data-i18n="nav_services"></a></li>
-                <li><a href="/#events" data-i18n="nav_events"></a></li>
-                <li><a href="/#signup" data-i18n="nav_signup"></a></li>
-                <li><a href="/#contact" data-i18n="nav_contact"></a></li>
-                <li class="theme-container">
-                    <span class="theme-icon" id="theme-icon">☀️</span>
-                    <label class="theme-switch">
-                        <input type="checkbox" id="theme-toggle">
-                        <span class="slider"></span>
-                    </label>
-                    <div id="lang" class="language-switcher">
-                        <span title="Сменить язык на русский" id="flag-russian" style="margin-left: 10px; cursor: pointer; font-size: 27px;">🇷🇺</span>
-                        <span title="Сменить язык на английский" id="flag-english" style="margin-left: 10px; display: none; cursor: pointer; font-size: 27px;">🇺🇸</span>
-                    </div>
-                </li>
-            </ul>
-        </nav>
-    </header>
 
-    <section id="rules" class="center-both">
-        <h2 data-i18n="nav_rules"></h2>
-        <p class="rulestext" data-i18n="rulestext1"></p>
-        <p class="rulestext" data-i18n="rulestext2"></p>
-        <p class="rulestext" data-i18n="rulestext3"></p>
-        <p class="rulestext" data-i18n="rulestext4"></p>
-        <p class="rulestext" data-i18n="rulestext5"></p>
-        <p class="rulestext" data-i18n="rulestext6"></p>
-        <p class="rulestext" data-i18n="rulestext7"></p>
-        <p class="rulestext" data-i18n="rulestext8"></p>
-        <p class="rulestext" data-i18n="rulestext9"></p>
-        <p class="rulestext" data-i18n="rulestext10"></p>
-        <p class="rulestext" data-i18n="rulestextPS"></p>
-    </section>
+  <!-- ============ HEADER ============ -->
+  <header class="nav-bar">
+    <nav class="nav-container">
+      <a href="/" class="nav-logo">
+        <img src="assets/favicon.ico" alt="LOTUS">
+        <span>LOTUS</span>
+      </a>
 
-    <footer class="footer-bar">
-        <a href="https://vk.com/club_lotus_ny"><img class="bankicon" width="40" src="assets/favicon.ico"></a>
-        <p style="text-align: center; font-size:15px;" data-i18n="footer_copyright"></p>
-        <p style="text-align: center; font-size:15px;" data-i18n="footer_tagline"></p>
-    </footer>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="/#hero" class="nav-link" data-i18n="nav_about">Обо мне</a></li>
+        <li><a href="/#services" class="nav-link" data-i18n="nav_services">Услуги</a></li>
+        <li><a href="/#events" class="nav-link" data-i18n="nav_events">События</a></li>
+        <li><a href="/#signup" class="nav-link" data-i18n="nav_signup">Запись</a></li>
+        <li><a href="/#contact" class="nav-link" data-i18n="nav_contact">Контакты</a></li>
+      </ul>
 
-    <script src="/js/scripts.js"></script>
-    <script src="/js/lang.js"></script>
+      <div class="nav-controls">
+        <span class="theme-icon" id="themeIcon">☀️</span>
+        <label class="theme-switch">
+          <input type="checkbox" id="themeToggle">
+          <span class="theme-slider"></span>
+        </label>
+        <div class="lang-switcher">
+          <span class="lang-btn" id="flag-russian" title="Русский">🇷🇺</span>
+          <span class="lang-btn" id="flag-english" title="English" style="display:none">🇺🇸</span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">
+          <span class="nav-toggle-icon"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ RULES CONTENT ============ -->
+  <section class="rules-page">
+    <div class="container">
+      <div class="rules-container">
+        <h2 data-i18n="nav_rules">Мои правила</h2>
+
+        <div class="rule-item" data-i18n="rulestext1">1. Я прошу В ПОЛНОМ ОБЪЕМЕ и с максимальным усердием выполнять предложенные домашние задания, потому что успех процесса обучения зависит от совместного труда и вклада обоих сторон. В противном случае, я не гарантирую результата и оставляю за собой право отказаться от дальнейших проведений занятий.</div>
+        <div class="rule-item" data-i18n="rulestext2">2. Необходимо СИСТЕМАТИЧЕСКОЕ возвращение и повторение пройденного материала, даже если на уроке я не напомнила об этом. Изучение новых слов с урока и их систематическое повторение — залог успеха и предотвращения забывания.</div>
+        <div class="rule-item" data-i18n="rulestext3">3. Если по каким-то причинам вы хотите отказаться от занятий со мной или планируете отпуск/отдых от занятий, прошу предупредить меня не позднее, чем за ДВЕ НЕДЕЛИ. Если вы предупредите за меньший срок, то, к сожалению, мне придется засчитать занятия как проведенные в течение этих двух недель. Это огромная просьба, которую я прошу уважать, потому что мой доход зависит от моих уроков, и в период вашего отдыха я могу пригласить из листа ожидания других учеников.</div>
+        <div class="rule-item" data-i18n="rulestext4">4. Если вам необходимо отменить занятие, то я прошу сообщить мне об этом НЕ ПОЗДНЕЕ, чем за 4–5 часов до времени начала занятия (вечером накануне будет идеально). В противном случае занятие считается проведенным и полностью оплачивается вами.</div>
+        <div class="rule-item" data-i18n="rulestext5">5. В редких случаях мне приходится самой отменять занятие либо перенести его на другое удобное для вас и меня время. При отмене занятия по моей инициативе оно вами НЕ ОПЛАЧИВАЕТСЯ.</div>
+        <div class="rule-item" data-i18n="rulestext6">6. Оплату абонемента я прошу производить ЗА МЕСЯЦ вперед переводом на карту, данные которой я сообщаю в личном сообщении. Перевод я прошу производить В ДЕНЬ ОКОНЧАНИЯ предыдущего абонемента или ПЕРЕД началом урока по новому абонементу. При отсутствии оплаты в указанные сроки я оставляю за собой право не проводить дальнейших занятий.</div>
+        <div class="rule-item" data-i18n="rulestext7">7. Если занятия по абонементу закончились, и вы решили отдохнуть от занятий на какой-то период (ваше полное право, и я с пониманием к этому отношусь 😊), но планируете вернуться, то для сохранения за вами места я прошу внести ПОЛНОСТЬЮ оплату за новый абонемент в день окончания старого. В противном случае не гарантирую сохранность за вами места и времени.</div>
+        <div class="rule-item" data-i18n="rulestext8">8. Я также прошу не опаздывать на занятия или по крайней мере сразу СООБЩИТЬ по телефону. Если опоздание произошло по независящим от вас обстоятельствам и по уважительной причине, то, по возможности, время урока я постараюсь сделать полным. Если такой возможности у меня не будет, то занятие будет сокращено на время опоздания.</div>
+        <div class="rule-item" data-i18n="rulestext9">9. Домашнее задание на проверку (или вопросы, связанные с его выполнением) я прошу присылать ДО 20:00.</div>
+        <div class="rule-item" data-i18n="rulestext10">10. Если в течение процесса обучения у вас возникают какие-то пожелания или просьбы, я всегда открыта и готова их выслушать и скорректировать нашу программу соответственно. 😊</div>
+
+        <div class="rule-ps" data-i18n="rulestextPS">P.S. Очень надеюсь на понимание ❤️</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://vk.com/club_lotus_ny" target="_blank">LOTUS</a>
+        <span class="divider">·</span>
+        <a href="rules.html" data-i18n="nav_rules">Правила</a>
+        <span class="divider">·</span>
+        <a href="survey.html" data-i18n="nav_signup">Анкета</a>
+        <span class="divider">·</span>
+        <a href="https://www.donationalerts.com/r/Ganumuna" target="_blank" class="donation-link-footer" data-i18n="forcoffe">☕️ На чашечку кофе</a>
+      </div>
+      <p class="footer-text" data-i18n="footer_copyright">© 2026 LOTUS. Все права защищены.</p>
+      <p class="footer-text" data-i18n="footer_tagline">Язык — это моя жизнь, работа и хобби.</p>
+    </div>
+  </footer>
+
+  <!-- ============ BACK TO TOP ============ -->
+  <button class="back-to-top" id="backToTop" aria-label="Наверх">↑</button>
+
+  <script src="js/scripts.js"></script>
+  <script src="js/lang.js"></script>
 </body>
 </html>

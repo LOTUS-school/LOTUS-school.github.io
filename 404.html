@@ -1,7 +1,86 @@
-<html>
-<head><title>404 Not Found</title></head>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Страница не найдена | LOTUS</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-toutch-icon.png">
+  <meta name="description" content="Страница не найдена — LOTUS онлайн-школа английского языка">
+  <meta name="robots" content="noindex, follow">
+  <meta property="og:title" content="404 — LOTUS">
+  <meta property="og:description" content="Страница не найдена">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LOTUS">
+  <meta property="og:image" content="https://elt-lotus.ru/assets/apple-toutch-icon.png">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="canonical" href="https://elt-lotus.ru/404.html">
+</head>
 <body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.26.5 (MacOS X Server)</center>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav-bar">
+    <nav class="nav-container">
+      <a href="/" class="nav-logo">
+        <img src="assets/favicon.ico" alt="LOTUS">
+        <span>LOTUS</span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="/#hero" class="nav-link" data-i18n="nav_about">Обо мне</a></li>
+        <li><a href="/#services" class="nav-link" data-i18n="nav_services">Услуги</a></li>
+        <li><a href="rules.html" class="nav-link" data-i18n="nav_rules">Правила</a></li>
+        <li><a href="/#events" class="nav-link" data-i18n="nav_events">События</a></li>
+        <li><a href="/#signup" class="nav-link" data-i18n="nav_signup">Запись</a></li>
+        <li><a href="/#contact" class="nav-link" data-i18n="nav_contact">Контакты</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <span class="theme-icon" id="themeIcon">☀️</span>
+        <label class="theme-switch">
+          <input type="checkbox" id="themeToggle">
+          <span class="theme-slider"></span>
+        </label>
+        <div class="lang-switcher">
+          <span class="lang-btn" id="flag-russian" title="Русский">🇷🇺</span>
+          <span class="lang-btn" id="flag-english" title="English" style="display:none">🇺🇸</span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">
+          <span class="nav-toggle-icon"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============ 404 CONTENT ============ -->
+  <div class="error-page">
+    <div>
+      <h1>404</h1>
+      <h2 data-i18n="error_title">Страница не найдена</h2>
+      <p data-i18n="error_desc">Кажется, такой страницы не существует. Но это не повод расстраиваться —<br>лучше запишитесь на пробное занятие!</p>
+      <a href="/" class="btn btn-primary" data-i18n="error_cta">На главную</a>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="https://vk.com/club_lotus_ny" target="_blank">LOTUS</a>
+        <span class="divider">·</span>
+        <a href="rules.html" data-i18n="nav_rules">Правила</a>
+        <span class="divider">·</span>
+        <a href="survey.html" data-i18n="nav_signup">Анкета</a>
+        <span class="divider">·</span>
+        <a href="https://www.donationalerts.com/r/Ganumuna" target="_blank" class="donation-link-footer" data-i18n="forcoffe">☕️ На чашечку кофе</a>
+      </div>
+      <p class="footer-text" data-i18n="footer_copyright">© 2026 LOTUS. Все права защищены.</p>
+      <p class="footer-text" data-i18n="footer_tagline">Язык — это моя жизнь, работа и хобби.</p>
+    </div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+  <script src="js/lang.js"></script>
 </body>
 </html>
